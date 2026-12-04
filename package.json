@@ -1,6 +1,6 @@
 {
   "name": "dsh-xhs-chat-widget",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "小红书聊天悬浮窗：DSH 界面右下角不显眼小圆点，点开微信式悬浮聊天面板，内嵌小红书官方聊天页",
   "exports": {
