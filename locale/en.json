@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xiaohongshu chat bubble",
+    "description": "Shows an unobtrusive dot at the bottom-right of the Web UI; clicking it opens a WeChat-style floating chat panel that embeds the official Xiaohongshu chat page for reading and replying to messages.",
+    "detail": "docs/DETAIL.md"
+  }
+}

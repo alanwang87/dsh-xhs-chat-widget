@@ -1,0 +1,4 @@
+- insert:
+    - id: xhs-chat-widget
+      name: 'dsh-xhs-chat-widget'
+      config: {}

@@ -1,0 +1,33 @@
+{
+  "name": "dsh-xhs-chat-widget",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "小红书聊天悬浮窗：DSH 界面右下角不显眼小圆点，点开微信式悬浮聊天面板，内嵌小红书官方聊天页",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout"]
+    }
+  }
+}
